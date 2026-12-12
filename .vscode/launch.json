@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Demo (made-up data)",
+      "type": "debugpy", "request": "launch", "module": "elabsds",
+      "args": ["demo"],
+      "cwd": "${workspaceFolder}", "env": { "PYTHONPATH": "${workspaceFolder}/src" }, "console": "integratedTerminal"
+    },
+    {
+      "name": "2. Review page (run the demo first)",
+      "type": "debugpy", "request": "launch", "module": "elabsds",
+      "args": ["review", "--report", "demo/report.csv"],
+      "cwd": "${workspaceFolder}", "env": { "PYTHONPATH": "${workspaceFolder}/src" }, "console": "integratedTerminal"
+    }
+  ]
+}

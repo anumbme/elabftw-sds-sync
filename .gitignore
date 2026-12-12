@@ -1,0 +1,12 @@
+# secrets and lab data must never be committed
+config.ini
+*.csv
+*.pdf
+synonyms_cache.json
+demo/
+
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
