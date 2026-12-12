@@ -8,7 +8,7 @@ tool attaches a file automatically only when two independent signals agree. Ever
 
 ## Try it
 
-Needs Python 3.9 or newer. The demo uses made-up files and a pretend eLabFTW server on your own computer.
+Needs Python 3.12 or newer. The demo uses made-up files and a pretend eLabFTW server on your own computer.
 
 ```
 python -m pip install .
