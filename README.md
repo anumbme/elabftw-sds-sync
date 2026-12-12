@@ -73,4 +73,4 @@ They cover the matching rules, uploads that fail halfway, repeated uploads, chan
 - The tool does not check whether an SDS is current or comes from the right supplier.
 - "Approve" means the substance matches. It does not replace a safety assessment.
 
-Built with Claude Code as an AI coding assistant.
+Built with Python and developed with AI assistance.
